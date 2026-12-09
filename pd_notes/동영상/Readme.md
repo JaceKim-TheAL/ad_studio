@@ -61,7 +61,9 @@
 - 릴스영상 : [@standon.agencyk | 프로그래밍 언어 인기도 TOP20](https://www.instagram.com/p/DgpLgg0ia5K/)
 - 릴스영상 : [@bigpy_craft | 프로그래밍 언어 인기도 TOP20](https://www.instagram.com/p/DgpHS4PAp0B/)
 
-- 제작노트1
+#### 제작노트1
+
+- 주제를 정하고 적당한 데이타를 먼저 리서치
 ```
 한가지 더 만들어 보고 싶은게 생각 났는데. 
 역대로 전쟁사중에 가장 많이 참전했던 전쟁과  군인수를 순위레이스로 만들고 싶은데.. 데이타들은 있나?
