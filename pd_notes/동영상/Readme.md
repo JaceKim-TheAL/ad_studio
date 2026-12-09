@@ -61,7 +61,6 @@
 - 릴스영상 : [@standon.agencyk | 프로그래밍 언어 인기도 TOP20](https://www.instagram.com/p/DgpLgg0ia5K/)
 - 릴스영상 : [@bigpy_craft | 프로그래밍 언어 인기도 TOP20](https://www.instagram.com/p/DgpHS4PAp0B/)
 
----
 **제작노트**
 - STEP1: 주제를 정하고 관련주제에 맞는 데이타를 리서치, 데이터가 빈약하면 계속하여 다른주문 시도
 - STEP2: 정확한 타이틀과 적합한 용어를 선정
