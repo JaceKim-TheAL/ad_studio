@@ -1,4 +1,4 @@
-🏠 > [ad_studio](../) > [production](./) > **제작노트**
+🏠 > [ad_studio](../) > [pd_notes](./) > **광고제작노트**
 
 <table>
   <tr>
