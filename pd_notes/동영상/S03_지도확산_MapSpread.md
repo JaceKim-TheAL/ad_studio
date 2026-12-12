@@ -23,7 +23,7 @@
 
 Every World Cup Host & Winner (1930–2026) | 역대 월드컵 개최국·우승국
 
-[TOP](#index)
+[⬆ [TOP]](#index)
 
 <a name="post-copy"></a>
 
@@ -39,7 +39,7 @@ Which country are you supporting? ⚽
 
 여러분은 어느 나라를 응원하시나요? 🇰🇷⚽
 
-[TOP](#index)
+[⬆ [TOP]](#index)
 
 <a name="hashtags"></a>
 
@@ -47,7 +47,7 @@ Which country are you supporting? ⚽
 
 #Shorts #WorldCup #FIFAWorldCup #WorldCupHistory #FootballHistory #월드컵 #월드컵역사 #축구쇼츠
 
-[TOP](#index)
+[⬆ [TOP]](#index)
 
 <a name="production"></a>
 
@@ -62,20 +62,20 @@ Which country are you supporting? ⚽
 - 엔딩  우승국 8개국의 최종 순위와 응원 국가 질문
 - 오디오  내레이션 없이 합성 함성, 지도 전환음, 우승 공개 효과음
 
-[TOP](#index)
+[⬆ [TOP]](#index)
 
 <a name="references"></a>
 
 ## 제작 참고 자료
 
 - 대회별 개최국·우승국 — FIFA
-https://www.fifa.com/es/articles/todos-los-mundiales-de-la-historia-campeones-sedes-y-mejores-jugadores
+  - https://www.fifa.com/es/articles/todos-los-mundiales-de-la-historia-campeones-sedes-y-mejores-jugadores
 - 결승 경기장과 도시
-https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_final_stadiums
+  - https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_final_stadiums
 - 지도 — Natural Earth
-https://www.naturalearthdata.com/downloads/110m-cultural-vectors/
+  - https://www.naturalearthdata.com/downloads/110m-cultural-vectors/
 - 국기 — Flagcdn
-https://flagcdn.com/
+  - https://flagcdn.com/
 - 마스코트 역사와 이미지
   - https://www.fifa.com/pt/pt/articles/historia-mascotes-copa-do-mundo
   - https://inside.fifa.com/en/tournaments/mens/worldcup/2018russia/news/from-1966-to-2014-looking-back-at-fifa-world-cup-mascots-2764879
@@ -83,7 +83,7 @@ https://flagcdn.com/
   - https://x.com/FIFAWorldCup/status/964539013402169344
   - https://www.fourfourtwo.com/features/ranked-every-world-cup-mascot-worst-best
 
-[TOP](#index)
+[⬆ [TOP]](#index)
 
 <a name="reuse"></a>
 
@@ -104,7 +104,7 @@ https://flagcdn.com/
 5. 연도 오른쪽 빈 공간에는 무엇을 채울까?
    연도 옆에 그 대회의 공식 마스코트 이미지와 이름을 넣었다. 공식 마스코트가 처음 등장한 1966년부터 적용하고, 공동 개최 대회는 공식 마스코트를 함께 보여줬다.
 
-[TOP](#index)
+[⬆ [TOP]](#index)
 
 <a name="prompt-example"></a>
 
@@ -116,7 +116,7 @@ https://flagcdn.com/
 
 먼저 인트로와 첫 대회를 붙인 짧은 검수본을 만들어줘. 오프닝 볼륨, 국기 순서, 한글 크기, 첫 별을 확인한 뒤 전체 대회로 확장해줘. 최종 MP4와 게시 제목·게시글·해시태그·제작노트를 [Drive 폴더 링크]에 저장해줘.”
 
-[TOP](#index)
+[⬆ [TOP]](#index)
 
 <a name="revision-feedback"></a>
 
@@ -125,4 +125,4 @@ https://flagcdn.com/
 ‘타임코드 또는 화면 위치 + 바꿀 요소 + 원하는 결과 + 유지할 요소’ 순서로 알려준다.
 예시  “0:00 첫 함성만 낮춰서 부드럽게 들어오게 해줘. 0:03의 지도 전환음은 지금처럼 유지해줘.”
 
-[TOP](#index)
+[⬆ [TOP]](#index)
