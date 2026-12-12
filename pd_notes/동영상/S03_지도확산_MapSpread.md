@@ -68,20 +68,20 @@ Which country are you supporting? ⚽
 
 ## 제작 참고 자료
 
-대회별 개최국·우승국 — FIFA
+- 대회별 개최국·우승국 — FIFA
 https://www.fifa.com/es/articles/todos-los-mundiales-de-la-historia-campeones-sedes-y-mejores-jugadores
-결승 경기장과 도시
+- 결승 경기장과 도시
 https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_final_stadiums
-지도 — Natural Earth
+- 지도 — Natural Earth
 https://www.naturalearthdata.com/downloads/110m-cultural-vectors/
-국기 — Flagcdn
+- 국기 — Flagcdn
 https://flagcdn.com/
-마스코트 역사와 이미지
-https://www.fifa.com/pt/pt/articles/historia-mascotes-copa-do-mundo
-https://inside.fifa.com/en/tournaments/mens/worldcup/2018russia/news/from-1966-to-2014-looking-back-at-fifa-world-cup-mascots-2764879
-https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/mascots
-https://x.com/FIFAWorldCup/status/964539013402169344
-https://www.fourfourtwo.com/features/ranked-every-world-cup-mascot-worst-best
+- 마스코트 역사와 이미지
+  - https://www.fifa.com/pt/pt/articles/historia-mascotes-copa-do-mundo
+  - https://inside.fifa.com/en/tournaments/mens/worldcup/2018russia/news/from-1966-to-2014-looking-back-at-fifa-world-cup-mascots-2764879
+  - https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/mascots
+  - https://x.com/FIFAWorldCup/status/964539013402169344
+  - https://www.fourfourtwo.com/features/ranked-every-world-cup-mascot-worst-best
 
 [TOP](#index)
 
