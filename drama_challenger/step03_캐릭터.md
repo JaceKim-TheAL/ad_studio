@@ -8,10 +8,10 @@
 
 <table>
   <tr align="center">
-    <td>한결 후보1</td>
-    <td>한결 후보2</td>
-    <td>연화 후보1</td>
-    <td>연화 후보2</td>
+    <td width="300">한결 후보1</td>
+    <td width="300">한결 후보2</td>
+    <td width="300">연화 후보1</td>
+    <td width="300">연화 후보2</td>
   </tr>
   <tr align="center">
     <td><img src="./images/hangyeol-1.jpg" width="300"></td>
