@@ -8,12 +8,14 @@
 
 <table>
   <tr>
-    <td>한결 후보</td>
-    <td><img src="./images/hangyeol-1.jpg" width="300"></td>
-    <td><img src="./images/hangyeol-2.jpg" width="300"></td>
+    <td>한결 후보1</td>
+    <td>한결 후보2</td>
+    <td>연화 후보1</td>
+    <td>연화 후보2</td>
   </tr>
   <tr>
-    <td>연화 후보</td>
+    <td><img src="./images/hangyeol-1.jpg" width="300"></td>
+    <td><img src="./images/hangyeol-2.jpg" width="300"></td>
     <td><img src="./images/yeonhwa-1.jpg" width="300"></td>
     <td><img src="./images/yeonhwa-2.jpg" width="300"></td>
   </tr>
