@@ -9,9 +9,9 @@
 
 <table>
   <tr align="center">
-    <td>장면1</td>
-    <td>장면2</td>
-    <td>장면3</td>
+    <td width="300">장면1</td>
+    <td width="300">장면2</td>
+    <td width="300">장면3</td>
   </tr>
   <tr align="center">
     <td><img src="./images/scene-01.jpg" width="300"></td>
@@ -24,9 +24,40 @@
     <td>연화가 약초 바구니를 끌어안고 경계, 한결이 양손 들어 달래는 첫 만남</td>
   </tr>
   <tr align="center">
+    <td colspan="3"></td>
+  </tr>
+  <tr align="center">
     <td>장면4</td>
     <td>장면5</td>
     <td>장면6</td>
+  </tr>
+  <tr align="center">
+    <td><img src="./images/scene-04.jpg" width="300"></td>
+    <td><img src="./images/scene-05.jpg" width="300"></td>
+    <td><img src="./images/scene-06.jpg" width="300"></td>
+  </tr>
+  <tr align="left">
+    <td>굶주린 아이가 쓰러져 있고 연화가 상태를 살피며 한결이 걱정스럽게 봄 </td>
+    <td>한결이 허공을 보고 시스템과 협상하듯 따지고 마을 사람들은 어리둥절</td>
+    <td>가마솥 라면이 끓고 한결이 젓가락으로 면을 높이 들어 올림 (라면 봉지 글자 문제로 봉지 빼고 재생성한 버전) </td>
+  </tr>
+  <tr align="center">
+    <td colspan="3"></td>
+  </tr>
+  <tr align="center">
+    <td>장면7</td>
+    <td>장면8</td>
+    <td>장면9</td>
+  </tr>
+  <tr align="center">
+    <td><img src="./images/scene-07.jpg" width="300"></td>
+    <td><img src="./images/scene-08.jpg" width="300"></td>
+    <td><img src="./images/scene-09.jpg" width="300"></td>
+  </tr>
+  <tr align="left">
+    <td>마을 사람들이 라면을 먹고 감격, 아이가 웃고 어른들이 한결에게 절함</td>
+    <td>연화의 경계 풀린 미소와 한결 투샷 (아래 v2 결정 참조)</td>
+    <td>해 질 녘 마을, 한결이 허공을 보고 굳은 클리프행어 컷</td>
   </tr>
 </table>
 
