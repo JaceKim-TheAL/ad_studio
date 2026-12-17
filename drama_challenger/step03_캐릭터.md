@@ -7,17 +7,23 @@
 ## 확정 캐릭터
 
 <table>
-  <tr>
+  <tr align="center">
     <td>한결 후보1</td>
     <td>한결 후보2</td>
     <td>연화 후보1</td>
     <td>연화 후보2</td>
   </tr>
-  <tr>
+  <tr align="center">
     <td><img src="./images/hangyeol-1.jpg" width="300"></td>
     <td><img src="./images/hangyeol-2.jpg" width="300"></td>
     <td><img src="./images/yeonhwa-1.jpg" width="300"></td>
     <td><img src="./images/yeonhwa-2.jpg" width="300"></td>
+  </tr>
+  <tr>
+    <td>둥근 얼굴, 당황한 표정이라 코믹한 주인공 느낌이 강함</td>
+    <td>갸름한 얼굴, 피곤한 눈매라 야간 알바생 짠한 느낌</td>
+    <td>연한 한복, 맑고 단정한 청순한 느낌</td>
+    <td>푸른 한복에 땋은 머리, 또렷하고 강한 인상</td>
   </tr>
 </table>
 
