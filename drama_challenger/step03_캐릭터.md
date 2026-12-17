@@ -6,9 +6,21 @@
 
 ## 확정 캐릭터
 
+<table>
+  <tr>
+    <td>한결 후보</td>
+    <td><img src="./images/hangyeol-1.jpg" width="300"></td>
+    <td><img src="./images/hangyeol-2.jpg" width="300"></td>
+  </tr>
+  <tr>
+    <td>연화 후보</td>
+    <td><img src="./images/yeonhwa-1.jpg" width="300"></td>
+    <td><img src="./images/yeonhwa-2.jpg" width="300"></td>
+  </tr>
+</table>
+
 ### 한결 — 후보 1번 확정
 
-![한결1](./images/hangyeol-1.jpg)
 - 파일: `images/hangyeol-1.jpg`
 - 드라이브: https://drive.google.com/file/d/1UjAWfcdKOQ0DtchoBw_u6uU-GXN26-XT/view?usp=drivesdk
 - 인상: 둥근 얼굴, 당황한 표정
@@ -16,7 +28,6 @@
 
 ### 연화 — 후보 2번 확정
 
-![연화21](./images/yeonhwa-2.jpg)
 - 파일: `images/yeonhwa-2.jpg`
 - 드라이브: https://drive.google.com/file/d/1E8qEBqTm-DwbM5e8NPJDIQKPYVkw1DQn/view?usp=drivesdk
 - 인상: 푸른 한복, 땋은 머리, 또렷하고 강한 인상
