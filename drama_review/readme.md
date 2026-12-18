@@ -2,7 +2,7 @@
 
 <table>
   <tr>
-    <td><a href="./">[칸도라 후카요미]</a></td>
+    <!-- <td><a href="./">[칸도라 후카요미]</a></td> -->
     <td><a href="S01_결정시트.md">S01_결정시트</a></td>
     <td><a href="S02_대본초안.md">S02_대본초안</a></td>
     <td><a href="S03_대본검수.md">S03_대본검수</a></td>
