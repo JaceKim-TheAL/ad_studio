@@ -3,15 +3,15 @@
 <table>
   <tr>
     <!-- <td><a href="./">[칸도라 후카요미]</a></td> -->
-    <td><a href="S01_결정시트.md">S01_결정시트</a></td>
-    <td><a href="S02_대본초안.md">S02_대본초안</a></td>
-    <td><a href="S03_대본검수.md">S03_대본검수</a></td>
-    <td><a href="S04_대본확정.md">S04_대본확정</a></td>
-    <td><a href="S05_번역대본.md">S05_번역대본</a></td>
-    <td><a href="S06_역번역검토.md">S06_역번역검토</a></td>
-    <td><a href="S07_제작준비.md">S07_제작준비</a></td>
-    <td><a href="S08_영상제작.md">S08_영상제작</a></td>
-    <td><a href="S09_영상배포.md">S09_영상배포</a></td>
+    <td><a href="S01_결정시트.md">1️⃣결정시트</a></td>
+    <td><a href="S02_대본초안.md">2️⃣대본초안</a></td>
+    <td><a href="S03_대본검수.md">3️⃣대본검수</a></td>
+    <td><a href="S04_대본확정.md">4️⃣대본확정</a></td>
+    <td><a href="S05_번역대본.md">5️⃣번역대본</a></td>
+    <td><a href="S06_역번역검토.md">6️⃣역번역검토</a></td>
+    <td><a href="S07_제작준비.md">7️⃣제작준비</a></td>
+    <td><a href="S08_영상제작.md">8️⃣영상제작</a></td>
+    <td><a href="S09_영상배포.md">9️⃣영상배포</a></td>
   </tr>
 </table>
 
